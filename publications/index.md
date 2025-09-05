@@ -123,9 +123,6 @@ Preprints that are updated to journal/conference publications are not presented 
 -   [Generalized Kernel Inducing Points by Duality Gap for Dataset Distillation](https://arxiv.org/abs/2502.12607)
     -   Tatsuya Aoyama, Hanting Yang, Hiroyuki Hanada, Satoshi Akahane, Tomonari Tanaka, Yoshito Okura, Yu Inatsu, Noriaki Hashimoto, Taro Murayama, Hanju Lee, Shinya Kojima, Ichiro Takeuchi
     -   arXiv:2502.12607
--   [Conditional Latent Space Molecular Scaffold Optimization for Accelerated Molecular Design](https://arxiv.org/abs/2411.01423)
-    -   Onur Boyar, Hiroyuki Hanada, Ichiro Takeuchi
-    -   arXiv:2411.01423
 -   @ **[Distributionally Robust Safe Sample Screening](https://arxiv.org/abs/2406.05964)**
     -   Hiroyuki Hanada, Satoshi Akahane, Yu Inatsu, Tatsuya Aoyama, Yoshito Okura, Tomonari Tanaka, Shinya Kojima, Lee Hanju, Ichiro Takeuchi
     -   arXiv:2406.05964
