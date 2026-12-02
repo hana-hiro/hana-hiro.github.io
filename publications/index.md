@@ -77,6 +77,27 @@ Preprints noted &quot;Old preprint version&quot; may be largely updated from jou
 
 ## Reports / Workshop presentations (not refereed)
 
+-   選択的分類によるマシンアンラーニング後の予測一致保証
+    -   Hayate Kondo, Heng Ji, Hiroyuki Hanada, Noriaki Hashimoto, Ichiro Takeuchi
+    -   [第24回情報学ワークショップ](https://sites.google.com/view/winf2026/) 2026年12月5日, Nagakute, Japan, 2026
+-   加法的潜在空間を用いたベイズ最適化
+    -   Shunto Yokota, Hiroyuki Hanada, Noriaki Hashimoto, Ichiro Takeuchi
+    -   [第24回情報学ワークショップ](https://sites.google.com/view/winf2026/) 2026年12月5日, Nagakute, Japan, 2026
+-   LLMによる化合物探索における選択バイアスを考慮した有意性検定
+    -   Kazuki Eguchi, Ryuto Hayashi, Heng Ji, Noriaki Hashimoto, Hiroyuki Hanada, Ichiro Takeuchi
+    -   [第24回情報学ワークショップ](https://sites.google.com/view/winf2026/) 2026年12月5日, Nagakute, Japan, 2026
+-   ロバストベイズ最適化を用いた翼断面形状最適化
+    -   Sota Nakahara, Heishiro Fukuoka, Hiroyuki Hanada, Shuhei Sugiura, Cui Yi, Shion Takeno, Ichiro Takeuchi
+    -   [第24回情報学ワークショップ](https://sites.google.com/view/winf2026/) 2026年12月5日, Nagakute, Japan, 2026
+-   @ **共変量シフトへの頑強性を考慮したセーフ特徴スクリーニング**
+    - Hiroyuki Hanada, Satoshi Akahane, Noriaki Hashimoto, Shion Takeno, Ichiro Takeuchi
+    -   [第29回情報論的学習理論ワークショップ](https://ibisml.org/ibis2026/) 2026年10月26日～10月29日, Saitama, Japan, 2026
+-   マルチインスタンス学習に対する選択的推論と計算病理学への応用
+    - Noriaki Hashimoto, Shuichi Nishino, Teruyuki Katsuoka, Tomohiro Shiraishi, Daiki Miwa, Hiroyuki Hanada, Jun Sakuma, Hidekata Hontani, Hiroaki Miyoshi, Ichiro Takeuchi
+    -   [第29回情報論的学習理論ワークショップ](https://ibisml.org/ibis2026/) 2026年10月26日～10月29日, Saitama, Japan, 2026
+-   ラベルシフト下のデータストリームにおける確率保証つき再学習判定
+    - Ryu Tamabayashi, Hiroyuki Hanada, Noriaki Hashimoto, Ichiro Takeuchi
+    -   [第29回情報論的学習理論ワークショップ](https://ibisml.org/ibis2026/) 2026年10月26日～10月29日, Saitama, Japan, 2026
 -   遊離した細胞の遊離前位置特定を目的とした複数物体追跡
     -   Shun Shimura, Yuko Ukai, Hiroyuki Hanada, Kouichi Taji, Yoshikatsu Sato, Ichiro Takeuchi
     -   [日本オペレーションズ・リサーチ学会 2024年秋季研究発表会](https://orsj.org/nc2024f/) 2024年9月10日～11日, Nagoya, Japan, 2024
