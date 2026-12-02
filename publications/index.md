@@ -15,7 +15,7 @@ Preprints noted &quot;Old preprint version&quot; may be largely updated from jou
 
 -   [Conditional Latent Space Molecular Scaffold Optimization for Accelerated Molecular Design](https://openreview.net/forum?id=KhxVc9RBJv) (Old preprint version released in November 2024: [arXiv:2411.01423](https://arxiv.org/abs/2411.01423))
     -   Onur Boyar, Hiroyuki Hanada, Ichiro Takeuchi
-    -   [Transactions on Machine Learning Research](https://jmlr.org/tmlr/), To appear
+    -   [Transactions on Machine Learning Research](https://jmlr.org/tmlr/), September 2025
 -   [Distributionally Robust Coreset Selection under Covariate Shift](https://openreview.net/forum?id=Eu7XMLJqsC)
     -   Tomonari Tanaka, Hiroyuki Hanada, Hanting Yang, Tatsuya Aoyama, Yu Inatsu, Satoshi Akahane, Yoshito Okura, Noriaki Hashimoto, Taro Murayama, Hanju Lee, Shinya Kojima, Ichiro Takeuchi
     -   [Transactions on Machine Learning Research](https://jmlr.org/tmlr/), June 2025
