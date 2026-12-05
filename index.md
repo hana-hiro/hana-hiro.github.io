@@ -3,13 +3,9 @@ layout: default
 title: Home
 ---
 
-<!--[begin navigation]--><hr><div><span style="margin: 0.5em; padding: 0.5em; border: 1px solid #333;"><a href="../">Top (トップ)</a></span><span style="margin: 0.5em; padding: 0.5em; border: 1px solid #333;"><a href="../publications">Publications (業績)</a></span><span style="margin: 0.5em; padding: 0.5em; border: 1px solid #333;"><a href="../funds">Research Funds (研究費)</a></span><span style="margin: 0.5em; padding: 0.5em; border: 1px solid #333;"><a href="../lectures">Lectures (講義)</a></span><span style="margin: 0.5em; padding: 0.5em; border: 1px solid #333;"><a href="../memo">Notes about research (研究関連メモ)</a></span></div><hr><!--[end navigation]-->
+<!--[begin navigation]--><hr><div style="line-height: 2.2em"><span style="margin: 0.5em; padding: 0.5em; border: 1px solid #333; background: #dfd; white-space: nowrap"><a href="../">Top (トップ)</a></span><span style="margin: 0.5em; padding: 0.5em; border: 1px solid #333; background: #dfd; white-space: nowrap"><a href="../publications">Publications (業績)</a></span><span style="margin: 0.5em; padding: 0.5em; border: 1px solid #333; background: #dfd; white-space: nowrap"><a href="../funds">Research Funds (研究費)</a></span><span style="margin: 0.5em; padding: 0.5em; border: 1px solid #333; background: #dfd; white-space: nowrap"><a href="../lectures">Lectures (講義)</a></span><span style="margin: 0.5em; padding: 0.5em; border: 1px solid #333; background: #dfd; white-space: nowrap"><a href="../memo">Notes about research (研究関連メモ)</a></span></div><hr><!--[end navigation]-->
 
 A researcher on information science.
-
--   [Publications (業績)](publications/)
--   [Research Funds (研究費)](funds/)
--   [Notes about research --  mainly mathematical topics (研究関連のメモ -- 主に数学)](memo/)
 
 ![At the poster session in AAAI2018 on 5th February 2018](photo-aaai2018.jpg)  
 (At the poster session in AAAI2018 on 5th February 2018)
