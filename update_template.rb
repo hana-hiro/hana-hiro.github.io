@@ -11,7 +11,7 @@ CHILDREN_FOLDERS = {
 def html_by_operator(operator, depth)
   case operator
   when 'navigation'
-    html = '<hr><div style="line-height: 2.2em">' + CHILDREN_FOLDERS.map{ |k, v| "<span style=\"margin: 0.5em; padding: 0.5em; border: 1px solid #333; background: #dfd;\"><a style=\"white-space: nowrap\" href=\"#{'../' * depth}#{k}\">#{v}</a></span>" }.join('') + '</div><hr>'
+    html = '<hr><div style="line-height: 2.2em">' + CHILDREN_FOLDERS.map{ |k, v| "<span style=\"margin: 0.5em; padding: 0.5em; border: 1px solid #333; background: #ddf;\"><a style=\"display: inline-block; white-space: nowrap\" href=\"#{'../' * depth}#{k}\">#{v}</a></span>" }.join('') + '</div><hr>'
   else
     raise ArgumentError, "Unknown operator: #{operator}"
   end
