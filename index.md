@@ -3,6 +3,8 @@ layout: default
 title: Home
 ---
 
+<!--[begin navigation]--><hr><div style="display: flex; justify-content: space-between;"><span style="margin: 0em 0.5em; padding: 0.5em; border: 1px solid #333;"><a href="../publications">Publications (業績)</a></span><span style="margin: 0em 0.5em; border: 1px solid #333;"><a href="../funds">Research Funds (研究費)</a></span><span style="margin: 0em 0.5em; border: 1px solid #333;"><a href="../lectures">Lectures (講義)</a></span><span style="margin: 0em 0.5em; border: 1px solid #333;"><a href="../memo">Notes about research (研究関連メモ)</a></span></div></hr><!--[end navigation]-->
+
 A researcher on information science.
 
 -   [Publications (業績)](publications/)
