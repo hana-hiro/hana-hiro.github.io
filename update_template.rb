@@ -1,4 +1,5 @@
-#!/usr/bin/env ruby -K utf-8
+#!/usr/bin/env ruby -E utf-8
+# -*- coding: utf-8 -*-
 
 CHILDREN_FOLDERS = {
   '' => 'Top (トップ)',
@@ -11,7 +12,7 @@ CHILDREN_FOLDERS = {
 def html_by_operator(operator, path)
   case operator
   when 'navigation'
-    html = '<hr><div style="line-height: 2.2em">' + CHILDREN_FOLDERS.map{ |k, v|
+    html = '<hr><div style="line-height: 2.2">' + CHILDREN_FOLDERS.map{ |k, v|
       bgcolor = ((((path.empty? || path.first == '.') && k == '') || (path.first == k)) ? 'background: #ffd;' : '')
       "<span style=\"margin: 0.5em; padding: 0.5em; border: 1px solid #333; #{bgcolor}\"><a style=\"display: inline-block; white-space: nowrap\" href=\"#{'../' * path.size}#{k}\">#{v}</a></span>"
     }.join('') + '</div><hr>'
@@ -31,9 +32,8 @@ Dir.glob('**/index.md').each do |infile|
       path = File.dirname(infile).split('/')
       outhtml = html_by_operator(operator, path)
 
-      begin_tag + outhtml + end_tag
+      begin_tag + "\n" + outhtml + "\n" + end_tag + "\n"
     }
     open(infile, 'w'){ |f| f.write(buf) }
   end
 end
-
