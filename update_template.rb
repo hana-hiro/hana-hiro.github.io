@@ -14,7 +14,7 @@ def html_by_operator(operator, path)
   when 'navigation'
     html = '<hr><div style="line-height: 2.2">' + CHILDREN_FOLDERS.map{ |k, v|
       bgcolor = ((((path.empty? || path.first == '.') && k == '') || (path.first == k)) ? 'background: #ffd;' : '')
-      "<span style=\"margin: 0.5em; padding: 0.5em; border: 1px solid #333; #{bgcolor}\"><a style=\"display: inline-block; white-space: nowrap\" href=\"#{'../' * path.size}#{k}\">#{v}</a></span>"
+      "<span style=\"margin: 0.5em; padding: 0.7em; border: 1px solid #333; #{bgcolor}\"><a style=\"display: inline-block; white-space: nowrap\" href=\"#{'../' * path.size}#{k}\">#{v}</a></span>"
     }.join('') + '</div><hr>'
   else
     raise ArgumentError, "Unknown operator: #{operator}"

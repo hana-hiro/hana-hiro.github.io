@@ -4,8 +4,9 @@ title: Publications
 ---
 
 <!--[begin navigation]-->
-<hr><div style="line-height: 2.2"><span style="margin: 0.5em; padding: 0.5em; border: 1px solid #333; "><a style="display: inline-block; white-space: nowrap" href="../">Top (トップ)</a></span><span style="margin: 0.5em; padding: 0.5em; border: 1px solid #333; background: #ffd;"><a style="display: inline-block; white-space: nowrap" href="../publications">Publications (業績)</a></span><span style="margin: 0.5em; padding: 0.5em; border: 1px solid #333; "><a style="display: inline-block; white-space: nowrap" href="../funds">Research Funds (研究費)</a></span><span style="margin: 0.5em; padding: 0.5em; border: 1px solid #333; "><a style="display: inline-block; white-space: nowrap" href="../lectures">Lectures (講義)</a></span><span style="margin: 0.5em; padding: 0.5em; border: 1px solid #333; "><a style="display: inline-block; white-space: nowrap" href="../memo">Notes about research (研究関連メモ)</a></span></div><hr>
+<hr><div style="line-height: 2.2"><span style="margin: 0.5em; padding: 0.7em; border: 1px solid #333; "><a style="display: inline-block; white-space: nowrap" href="../">Top (トップ)</a></span><span style="margin: 0.5em; padding: 0.7em; border: 1px solid #333; background: #ffd;"><a style="display: inline-block; white-space: nowrap" href="../publications">Publications (業績)</a></span><span style="margin: 0.5em; padding: 0.7em; border: 1px solid #333; "><a style="display: inline-block; white-space: nowrap" href="../funds">Research Funds (研究費)</a></span><span style="margin: 0.5em; padding: 0.7em; border: 1px solid #333; "><a style="display: inline-block; white-space: nowrap" href="../lectures">Lectures (講義)</a></span><span style="margin: 0.5em; padding: 0.7em; border: 1px solid #333; "><a style="display: inline-block; white-space: nowrap" href="../memo">Notes about research (研究関連メモ)</a></span></div><hr>
 <!--[end navigation]-->
+
 
 
 # Publications (業績)
